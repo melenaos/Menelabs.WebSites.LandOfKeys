@@ -1,0 +1,11 @@
+node_modules/
+site/.vitepress/dist/
+site/.vitepress/cache/
+.env*
+.npmrc
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json

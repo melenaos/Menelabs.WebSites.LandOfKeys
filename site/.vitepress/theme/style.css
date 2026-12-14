@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* The app's own fonts, served from this site (no outside font host, so no third party sees visitors) */
+@font-face { font-family: "Inter"; src: url("/fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("/fonts/Inter-Semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("/fonts/Fraunces-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("/fonts/Fraunces-Semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+/* The app's colours (PianoBasics/Resources/Styles/Colors.xaml) */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+
+  --color-primary: #1f6b66;
+  --color-primary-hover: #154d4a;
+  --color-primary-tint: #e4efec;
+  --color-accent: #c9773f;
+  --color-accent-panel: #fbefe5;
+  --color-accent-text: #8a4b1f;
+  --color-ink: #1d2b2a;
+  --color-muted: #56635f;
+  --color-page: #f2f4f1;
+  --color-surface: #ffffff;
+  --color-right-hand: #2563a8;
+  --color-left-hand: #3f9a5e;
+}
+
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold transition-colors; }
+@utility btn-primary { @apply btn bg-primary text-white hover:bg-primary-hover; }
+@utility btn-ghost { @apply btn border border-primary/30 text-primary hover:bg-primary-tint; }
+@utility container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+@utility eyebrow { @apply text-sm font-semibold uppercase tracking-widest text-accent-text; }
+
+@layer base {
+  html { @apply bg-page text-ink antialiased; }
+  body { @apply font-sans; }
+  h1, h2, h3 { @apply font-display text-ink; }
+}
+
+@layer components {
+
+  .prose-lok {
+    @apply prose prose-lg max-w-none text-ink;
+    --tw-prose-headings: var(--color-ink);
+    --tw-prose-links: var(--color-primary);
+    --tw-prose-bold: var(--color-ink);
+    --tw-prose-bullets: var(--color-accent);
+    --tw-prose-quote-borders: var(--color-accent);
+  }
+  .prose-lok :where(h2, h3) { @apply font-display font-semibold; }
+  .prose-lok :where(a) { @apply underline-offset-2 hover:text-primary-hover; }
+
+  /* A visible box for anything the owner still has to answer or review */
+  .todo { @apply my-6 rounded-xl border-2 border-dashed border-accent bg-accent-panel px-5 py-4 text-base text-accent-text; }
+  .todo :where(p) { @apply my-1; }
+}
+
+@layer components {
+  .todo-inline { @apply rounded bg-accent-panel px-1.5 font-semibold text-accent-text not-italic; }
+}
+
+/* Wide tables scroll inside the article instead of widening the page on phones */
+@layer components {
+  .prose-lok :where(table) { @apply block overflow-x-auto whitespace-nowrap; }
+}

@@ -1,0 +1,12 @@
+{
+  "projectType": "vitepress",
+  "planFolder": "plans",
+  "docsFolder": "docs",
+  "commands": {
+    "dev": "pnpm site:dev",
+    "build": "pnpm site:build",
+    "test": "",
+    "lint": ""
+  },
+  "conventionsDoc": ""
+}
