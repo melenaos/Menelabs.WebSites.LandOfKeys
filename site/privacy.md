@@ -8,21 +8,15 @@ lead: Land of Keys works without an account, and then nothing about you leaves y
 
 <div class="todo">
 
-**Draft, not yet in force.** Someone qualified must review this policy before it goes live. Every box like this one is a question still open.
+**Draft, not yet in force.** This policy is waiting for its review before it goes live. Every box like this one is a question still open.
 
 </div>
 
-*Last updated: <span class="todo-inline">TODO: effective date</span>*
+*Last updated: 15 December 2026*
 
 ## Who we are
 
-Land of Keys is made by **Menelabs O.E.**, Athens, Greece. We decide what happens to the data described here (we are its "controller").
-
-<div class="todo">
-
-TODO(owner): the company's registered address (and registration number, if you want it shown).
-
-</div>
+Land of Keys is made by **Menelabs O.E.**, Mastrakas, Viros, Corfu 49084, Greece. We decide what happens to the data described here (we are its "controller").
 
 Questions about your data: **[hello@landofkeys.com](mailto:hello@landofkeys.com)**. We answer within one month.
 
@@ -65,19 +59,13 @@ We use this only to keep your progress the same on all your computers. No ads, n
 
 ## Logs and counts
 
-Our server writes one line for each request it handles: the method, the path, the result and how long it took. These lines hold **no IP address and no email address**. They go to Menelabs' own logging server.
+Our server writes one line for each request it handles: the method, the path, the result and how long it took. These lines hold **no IP address, no email address and nothing else sensitive**. They go to Menelabs' own logging server.
 
 The server also counts how many sign-ins and syncs succeed or fail. The counts hold no personal data.
 
 The app keeps its own log files on your computer only. They are not sent to us.
 
 **Why we may:** to keep the service running and secure (our legitimate interest, GDPR Article 6(1)(f)).
-
-<div class="todo">
-
-TODO(owner): how long server logs are kept (Loki retention), and where the logging server is hosted.
-
-</div>
 
 ## This website
 
@@ -88,7 +76,7 @@ TODO(owner): how long server logs are kept (Loki retention), and where the loggi
 
 <div class="todo">
 
-TODO(owner): where the installer is downloaded from (that host sees the IP address of everyone who downloads it), and confirm Umami is switched on for landofkeys.com.
+TODO(owner): where the installer is downloaded from. That host sees the IP address of everyone who downloads it, so it is named here once the download link is set.
 
 </div>
 
@@ -103,13 +91,7 @@ Some of these companies are in the United States. Where your data leaves the EU,
 
 ## How long we keep it
 
-Your account and progress stay until you delete the account.
-
-<div class="todo">
-
-TODO(owner): are accounts that haven't been used for a long time ever removed? If so, after how long?
-
-</div>
+Your account and progress stay until you delete the account. If you don't use it for five years, we delete it, with all its progress.
 
 ## Deleting your account
 

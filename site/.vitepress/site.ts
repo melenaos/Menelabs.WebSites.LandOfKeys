@@ -6,8 +6,8 @@ export const siteUrl = 'https://landofkeys.com'
 // which says the app is on its way.
 export const downloadUrl = ''
 
-// TODO(owner): the Umami website id for landofkeys.com (pulse.menelabs.com). The script is left out until it is set.
-export const umamiWebsiteId = ''
+// Umami website id for landofkeys.com on pulse.menelabs.com (website "Land of Keys").
+export const umamiWebsiteId = 'ac9f3f74-5317-4bc3-80fa-5b5be4b1804e'
 
 export const contactEmail = 'hello@landofkeys.com'
 
