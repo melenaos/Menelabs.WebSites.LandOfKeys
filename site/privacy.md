@@ -6,12 +6,6 @@ description: What Land of Keys keeps about you, why, who helps us run it, and ho
 lead: Land of Keys works without an account, and then nothing about you leaves your computer. This page explains what changes if you sign in, and what the website itself sees.
 ---
 
-<div class="todo">
-
-**Draft, not yet in force.** This policy is waiting for its review before it goes live. Every box like this one is a question still open.
-
-</div>
-
 *Last updated: 15 December 2026*
 
 ## Who we are
@@ -73,12 +67,6 @@ The app keeps its own log files on your computer only. They are not sent to us.
 - It sets no cookies.
 - It is hosted on **GitHub Pages**, whose servers see your IP address when they send you a page. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - We count visits with **Umami**, which we run ourselves at pulse.menelabs.com. It uses no cookies and does not store your IP address.
-
-<div class="todo">
-
-TODO(owner): where the installer is downloaded from. That host sees the IP address of everyone who downloads it, so it is named here once the download link is set.
-
-</div>
 
 ## Who helps us run it
 

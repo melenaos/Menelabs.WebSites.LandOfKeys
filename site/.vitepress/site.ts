@@ -3,7 +3,7 @@
 export const siteUrl = 'https://landofkeys.com'
 
 // TODO(owner): the installer or Microsoft Store URL. Until it is set, the Download buttons go to /download,
-// which says the app is on its way.
+// which says the app is on its way. When it is set, name its host in privacy.md ("This website"): it sees every downloader's IP.
 export const downloadUrl = ''
 
 // Umami website id for landofkeys.com on pulse.menelabs.com (website "Land of Keys").
