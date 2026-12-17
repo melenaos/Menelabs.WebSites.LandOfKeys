@@ -12,7 +12,7 @@ const steps = [
 ]
 
 const features = [
-  { title: 'A map of 27 worlds', text: 'Follow a winding road from Keyboard Village to The Grand Stage, in three levels. Every step is open, and ticks mark what you have done.' },
+  { title: 'A map of 27 worlds', text: 'Follow a winding road from Keyboard Village to The Grand Stage, in three levels. The first five worlds are free, and ticks mark what you have done.' },
   { title: 'A daily coach', text: 'About 20 to 30 minutes a day: a warm-up, the pieces going rusty, your next new steps and a song.' },
   { title: 'Reading pages and drills', text: 'Short pages with keyboard pictures, then quick drills: find the letter, the finger, the note on the staff, the interval.' },
   { title: 'Songs you know', text: 'A ladder of public-domain songs, each adding one new thing, and favourites like Für Elise, the Can-Can and The Entertainer.' },

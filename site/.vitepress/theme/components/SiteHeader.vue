@@ -6,6 +6,7 @@ import DownloadButton from './DownloadButton.vue'
 
 const links = [
   { text: 'How it works', href: '/#how-it-works' },
+  { text: 'Pricing', href: '/pricing' },
   { text: 'Blog', href: '/blog/' },
   { text: 'About', href: '/about' },
 ]

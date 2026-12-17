@@ -8,6 +8,7 @@ const columns = [
     title: 'Land of Keys',
     links: [
       { text: 'How it works', href: '/#how-it-works' },
+      { text: 'Pricing', href: '/pricing' },
       { text: 'Download', href: '/download' },
       { text: 'Blog', href: '/blog/' },
     ],
@@ -22,7 +23,10 @@ const columns = [
   },
   {
     title: 'Legal',
-    links: [{ text: 'Privacy policy', href: '/privacy' }],
+    links: [
+      { text: 'Terms of use and sale', href: '/terms' },
+      { text: 'Privacy policy', href: '/privacy' },
+    ],
   },
 ]
 </script>

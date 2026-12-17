@@ -1,0 +1,48 @@
+---
+layout: page
+title: Pricing
+eyebrow: Pricing
+description: Land of Keys is free to start. The full piano course is one purchase, $19, or $25 for a family of three. No subscription.
+lead: Start for free. Buy the full course once, if you want to keep going. No subscription.
+---
+
+## Free
+
+**$0, no account needed.**
+
+- The first five worlds of the path, from Keyboard Village to Chord Town: 58 steps of reading pages, drills, lessons and songs.
+- Two Christmas carols.
+- The daily coach, Listen, and every practice tool, for everything in the free part.
+
+The rest of the course stays visible on the map, marked "part of the full course", so you always see where the road goes.
+
+## Full course
+
+**$19, once.** Launch price.
+
+- Every world of the path, from your first note to The Grand Stage: all 27 worlds in three levels.
+- Every song: the step-by-step ladder, the children's, folk, classical, Christmas and fun collections.
+- Everything we add to the full course later, at no extra cost.
+- For one person: it belongs to your account and unlocks on every computer where you sign in.
+
+## Family licence
+
+**$25, once.** Launch price.
+
+- The same full course for **three accounts**: yours and two more.
+- You give the two places by email address, from the app. Whoever signs in with that address gets the full course.
+- You can change a place you've given until someone signs in with it. After that, it's theirs for good.
+
+## How buying works
+
+1. In the app, open **Unlock the full course** and sign in (with an emailed code, Google or Microsoft). The course belongs to that account.
+2. Pay in your browser. Our reseller **Paddle** handles the payment, sends the receipt and adds any VAT or sales tax for your country. You see the final price before you pay.
+3. Go back to Land of Keys. The full course unlocks there within a minute, and stays unlocked offline.
+
+Prices are in US dollars. Paddle can show them in your own currency.
+
+## Changed your mind?
+
+You can have your money back within **14 days** of buying, no questions asked. See the [terms of sale](/terms#refunds).
+
+Questions before you buy? Write to [hello@landofkeys.com](mailto:hello@landofkeys.com).

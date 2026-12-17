@@ -6,11 +6,9 @@ description: Land of Keys for Windows 10 and 11. What you need — a Windows PC 
 lead: Land of Keys runs on Windows and connects to your digital piano.
 ---
 
-<div class="todo">
+Land of Keys is on its way to the **Microsoft Store**. The download link will be here as soon as it's listed.
 
-TODO(owner): the download link (installer or Microsoft Store), and the price or "free" if you want it shown. Set `downloadUrl` in `site/.vitepress/site.ts` and every Download button on the site goes straight there.
-
-</div>
+**Free to start**: the first five worlds need no account and no payment. The full course is one purchase: **$19**, or **$25** for a family of three, with no subscription. See [pricing](/pricing).
 
 ## What you need
 
