@@ -37,7 +37,8 @@ export default defineConfig({
 
   sitemap: {
     hostname: `${siteUrl}/`,
-    transformItems: (items) => items.filter((item) => !item.url.startsWith('404')),
+    // Why: /checkout and /thanks are noindex steps of a purchase, not pages to find.
+    transformItems: (items) => items.filter((item) => !item.url.startsWith('404') && !['checkout', 'thanks'].includes(item.url)),
   },
 
   head: [
