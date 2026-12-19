@@ -11,7 +11,7 @@ export const umamiWebsiteId = 'ac9f3f74-5317-4bc3-80fa-5b5be4b1804e'
 
 // The live Paddle client-side token (live_…), from Paddle > Developer tools > Authentication, named "Land of Keys pay page".
 // Public by design: Paddle.js runs with it in the browser. Until it is set, /checkout says the payment window can't open.
-export const paddleClientToken = ''
+export const paddleClientToken = 'live_fb691c18c3f1facc69bb4e9635d'
 
 export const contactEmail = 'hello@landofkeys.com'
 
