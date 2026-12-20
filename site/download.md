@@ -6,7 +6,7 @@ description: Land of Keys for Windows 10 and 11. What you need — a Windows PC 
 lead: Land of Keys runs on Windows and connects to your digital piano.
 ---
 
-Land of Keys is on its way to the **Microsoft Store**. The download link will be here as soon as it's listed.
+Get Land of Keys from the **Microsoft Store**: [Land of Keys: Learn Piano](https://apps.microsoft.com/detail/9MWQD2KXF518). The Store installs it and keeps it up to date.
 
 **Free to start**: the first five worlds need no account and no payment. The full course is one purchase: **$19**, or **$25** for a family of three, with no subscription. See [pricing](/pricing).
 
@@ -21,7 +21,7 @@ No piano sound of its own? The app can also play pieces on the synthesizer built
 
 ## Getting started
 
-1. Install Land of Keys and connect your piano.
+1. Install Land of Keys [from the Microsoft Store](https://apps.microsoft.com/detail/9MWQD2KXF518) and connect your piano.
 2. Pick who's practising, and choose a course: **Complete beginner**, or **I know my way around the keys**.
 3. Choose how notes are named: Do Re Mi or C D E.
 4. Start the first lesson on the map.
