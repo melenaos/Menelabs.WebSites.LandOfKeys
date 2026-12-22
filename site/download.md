@@ -2,7 +2,7 @@
 layout: page
 title: Download Land of Keys
 eyebrow: Download
-description: Land of Keys for Windows 10 and 11. What you need — a Windows PC and a digital piano that connects by USB or Bluetooth MIDI.
+description: "Land of Keys for Windows 10 and 11. What you need: a Windows PC and a digital piano that connects by USB or Bluetooth MIDI."
 lead: Land of Keys runs on Windows and connects to your digital piano.
 ---
 
