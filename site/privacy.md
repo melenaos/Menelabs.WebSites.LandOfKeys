@@ -92,7 +92,7 @@ The app keeps its own log files on your computer only. They are not sent to us.
 - **Cloudflare**: sits in front of our server (its address and secure connection), so your connection to our server passes through it. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Paddle** (United Kingdom): sells the full course as our merchant of record: it takes the payment, handles tax and sends receipts. See [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
 
-Some of these companies are in the United States. Where your data leaves the EU, it is protected by the EU–US Data Privacy Framework or the European Commission's standard contractual clauses.
+Some of these companies are in the United States. Where your data leaves the EU, it is protected by the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.
 
 ## How long we keep it
 

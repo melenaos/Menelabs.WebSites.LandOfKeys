@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Learning to read piano music as an adult — where to start
+title: "Learning to read piano music as an adult: where to start"
 date: 2026-12-14
 author: Menelaos Vergis
 tags: [reading music, beginners]
