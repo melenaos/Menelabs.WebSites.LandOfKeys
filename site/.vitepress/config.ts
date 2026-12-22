@@ -69,15 +69,24 @@ export default defineConfig({
     const isPost = fm.layout === 'post'
     const url = pageUrl(page)
     const title = pageData.title || siteConfig.site.title
+    const image = fm.image ? `${siteUrl}${fm.image}` : undefined
     const head: HeadConfig[] = [
       ['meta', { property: 'og:type', content: isPost ? 'article' : 'website' }],
       ['meta', { property: 'og:site_name', content: 'Land of Keys' }],
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
       ['meta', { property: 'og:url', content: url }],
-      ['meta', { name: 'twitter:card', content: 'summary' }],
+      ['meta', { name: 'twitter:card', content: image ? 'summary_large_image' : 'summary' }],
       ['link', { rel: 'canonical', href: url }],
     ]
+    if (image) {
+      head.push(
+        ['meta', { property: 'og:image', content: image }],
+        ['meta', { property: 'og:image:width', content: '1200' }],
+        ['meta', { property: 'og:image:height', content: '630' }],
+        ['meta', { property: 'og:image:alt', content: fm.coverAlt ?? title }],
+      )
+    }
     if (pageData.isNotFound || fm.noindex) head.push(['meta', { name: 'robots', content: 'noindex, follow' }])
 
     const ldJson = (data: object) => head.push(['script', { type: 'application/ld+json' }, JSON.stringify(data)])
@@ -92,6 +101,7 @@ export default defineConfig({
         '@type': 'BlogPosting',
         headline: title,
         description,
+        ...(image ? { image } : {}),
         datePublished,
         dateModified,
         author: { '@type': 'Person', name: fm.author || founder.name, url: founder.url },
@@ -121,6 +131,7 @@ export default defineConfig({
         url: `${siteUrl}${p.url}`,
         title: p.frontmatter.title,
         summary: p.frontmatter.excerpt,
+        ...(p.frontmatter.image ? { image: `${siteUrl}${p.frontmatter.image}` } : {}),
         date_published: new Date(p.frontmatter.date).toISOString(),
         authors: [{ name: p.frontmatter.author || founder.name }],
       })),

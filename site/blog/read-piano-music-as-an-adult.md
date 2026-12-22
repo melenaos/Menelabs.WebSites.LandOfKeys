@@ -4,6 +4,8 @@ title: Learning to read piano music as an adult — where to start
 date: 2026-12-14
 author: Menelaos Vergis
 tags: [reading music, beginners]
+image: /images/blog/read-piano-music-as-an-adult/cover.jpg
+coverAlt: Read piano music as an adult in five steps, from finding middle C to practising a little every day, next to a grand staff with middle C between its two halves
 excerpt: Reading music looks like a code, but you only need a handful of landmarks to begin. Here’s the order that makes it click for adult beginners.
 ---
 
@@ -17,6 +19,8 @@ Every reading journey starts from one key. **Middle C** (Do) is the C closest to
 
 Play every C on the piano, from the bottom to the top. They sound the same, just higher or lower. That's an octave.
 
+<img src="/images/blog/read-piano-music-as-an-adult/middle-c.webp" alt="Two octaves of piano keys: every C is the white key just to the left of a group of two black keys, with middle C highlighted in the centre" width="1200" height="600" loading="lazy">
+
 ## 2. Learn the grand staff as two halves
 
 Piano music is written on a **grand staff**: two sets of five lines, joined.
@@ -26,6 +30,8 @@ Piano music is written on a **grand staff**: two sets of five lines, joined.
 
 Middle C sits between them, on its own short line. That small line is the bridge between the two hands.
 
+<img src="/images/blog/read-piano-music-as-an-adult/grand-staff.webp" alt="A grand staff with three landmark notes: G on the second line of the treble staff, middle C on its own short line between the staves, and F on the fourth line of the bass staff" width="1200" height="650" loading="lazy">
+
 ## 3. Read by steps, not by memorising every note
 
 You don't need to name every line and space from memory. Learn a few **landmark notes** (middle C, the G of the treble clef, the F of the bass clef) and read the rest by distance:
@@ -33,11 +39,15 @@ You don't need to name every line and space from memory. Learn a few **landmark 
 - line to the next space (or space to the next line) is a **step**: the next key;
 - line to the next line is a **skip**: jump one key.
 
+<img src="/images/blog/read-piano-music-as-an-adult/steps-and-skips.webp" alt="Two staves compared: a step goes from a line to the next space, and a skip goes from a line to the next line" width="1200" height="600" loading="lazy">
+
 Most beginner music moves in steps and skips. Read the shape of the line, and your fingers follow.
 
 ## 4. Let the finger numbers do the work
 
 Fingers are numbered 1 to 5 on each hand, thumb first. Beginner pieces start in a fixed **hand position**: right thumb on middle C, then one finger per key. If the next note is a step up, it's the next finger. You read *and* move without looking down.
+
+<img src="/images/blog/read-piano-music-as-an-adult/finger-numbers.webp" alt="Right-hand position on the keyboard: finger 1, the thumb, on middle C, then fingers 2 to 5 on D, E, F and G" width="1200" height="600" loading="lazy">
 
 ## 5. Practise a little, every day
 

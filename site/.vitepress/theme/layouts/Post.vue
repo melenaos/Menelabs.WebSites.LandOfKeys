@@ -22,6 +22,7 @@ const date = computed(() =>
         · by <a :href="founder.url" target="_blank" rel="noopener" class="hover:text-primary">{{ frontmatter.author ?? founder.name }}</a>
       </p>
     </header>
+    <img v-if="frontmatter.image" :src="frontmatter.image" :alt="frontmatter.coverAlt ?? ''" width="1200" height="630" fetchpriority="high" class="mb-10 h-auto w-full rounded-2xl" />
     <Content class="prose-lok" />
     <aside class="mt-16 rounded-2xl bg-primary-tint p-8">
       <h2 class="font-display text-2xl font-semibold">Practise on your own piano</h2>
