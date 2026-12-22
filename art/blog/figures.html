@@ -1,0 +1,156 @@
+<!doctype html>
+<!--
+  The editable source of every blog image. Open it as figures.html?id=<name> to see one figure;
+  render.py saves them all to site/public/images/blog/<slug>/.
+-->
+<html lang="en">
+<meta charset="utf-8">
+<title>Blog figures</title>
+<style>
+  @font-face { font-family: Inter; src: url(/site/public/fonts/Inter-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: Inter; src: url(/site/public/fonts/Inter-Semibold.ttf); font-weight: 600; }
+  @font-face { font-family: Fraunces; src: url(/site/public/fonts/Fraunces-Semibold.ttf); font-weight: 600; }
+  html, body { margin: 0; overflow: hidden; background: #fff; }
+  svg { display: block; }
+  text { font-family: Inter, sans-serif; font-weight: 600; }
+  .title { font-family: Fraunces, serif; }
+  .clef { font-family: "Segoe UI Symbol", "Noto Music", serif; font-weight: 400; }
+</style>
+<body>
+<script>
+const INK = '#1d2b2a', MUTED = '#56635f', PRIMARY = '#1f6b66', TINT = '#e4efec', PAGE = '#f2f4f1'
+const RIGHT = '#2563a8', LEFT = '#2f7d49', ACCENT = '#c9773f', PANEL = '#fbefe5'
+const LETTERS = ['C', 'D', 'E', 'F', 'G', 'A', 'B'], SOLFEGE = ['Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si']
+
+const text = (x, y, s, { size = 44, fill = INK, anchor = 'middle', cls = '' } = {}) =>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" class="${cls}">${s}</text>`
+const rect = (x, y, w, h, fill, r = 0, extra = '') =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${extra}/>`
+const line = (x1, y1, x2, y2, stroke = INK, w = 3, extra = '') =>
+  `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${stroke}" stroke-width="${w}" ${extra}/>`
+
+// White keys counted from a C (0 = C). colour(i) fills a key, label(i, centreX) draws on it, black(i) fills the black key after it.
+function keyboard({ x, y, w, h, count, first = 0, colour = () => null, label = () => '', black = () => null }) {
+  let whites = '', blacks = '', labels = ''
+  for (let n = 0; n < count; n++) {
+    const i = first + n, left = x + n * w
+    whites += rect(left + 1.5, y, w - 3, h, colour(i) ?? '#fff', 8, `stroke="${INK}" stroke-opacity=".35" stroke-width="2"`)
+    labels += label(i, left + w / 2)
+    const degree = ((i % 7) + 7) % 7
+    if (![2, 6].includes(degree) && n < count - 1)
+      blacks += rect(left + w - w * 0.29, y, w * 0.58, h * 0.58, black(i) ?? INK, 6)
+  }
+  return whites + blacks + labels
+}
+
+// Staff positions count white keys from C0, so middle C (C4) is 28. y(p) is a position's height; e4 is the treble's bottom line.
+const staff = (e4, gap) => ({
+  y: (p) => e4 - (p - 30) * gap / 2,
+  lines: (x1, x2, from) => [0, 2, 4, 6, 8].map((d) => line(x1, e4 - (from + d - 30) * gap / 2, x2, e4 - (from + d - 30) * gap / 2, INK, 3, 'stroke-opacity=".6"')).join(''),
+  note(x, p, fill) {
+    const cy = this.y(p)
+    return `<ellipse cx="${x}" cy="${cy}" rx="${gap * 0.66}" ry="${gap * 0.46}" fill="${fill}" transform="rotate(-20 ${x} ${cy})"/>`
+  },
+})
+const arrow = (x1, y1, x2, y2, c) => {
+  const a = Math.atan2(y2 - y1, x2 - x1), p = (d) => `${x2 - 22 * Math.cos(a + d)},${y2 - 22 * Math.sin(a + d)}`
+  return line(x1, y1, x2, y2, c, 5) + `<polygon points="${x2},${y2} ${p(0.45)} ${p(-0.45)}" fill="${c}"/>`
+}
+
+function grandStaff(x1, x2, e4, gap) {
+  const s = staff(e4, gap)
+  return line(x1, s.y(38), x1, s.y(18), INK, 5) + s.lines(x1, x2, 30) + s.lines(x1, x2, 18) +
+    `<text class="clef" x="${x1 + gap * 0.4}" y="${s.y(32) + gap * 1.45}" font-size="${gap * 5.6}" fill="${INK}">\u{1D11E}</text>` +
+    `<text class="clef" x="${x1 + gap * 0.4}" y="${s.y(24) + gap * 2.05}" font-size="${gap * 4.3}" fill="${INK}">\u{1D122}</text>`
+}
+
+const figures = {
+  'read-cover': [1200, 630, () => {
+    const steps = ['Find middle C', 'The two staves', 'Steps and skips', 'Finger numbers', 'A little every day']
+    return rect(0, 0, 1200, 630, PRIMARY) +
+      text(64, 122, 'Read piano music', { size: 66, fill: '#fff', anchor: 'start', cls: 'title' }) +
+      text(64, 194, 'as an adult', { size: 66, fill: '#fff', anchor: 'start', cls: 'title' }) +
+      steps.map((t, i) => `<circle cx="88" cy="${276 + i * 66}" r="24" fill="${PANEL}"/>` +
+        text(88, 287 + i * 66, i + 1, { size: 30, fill: '#8a4b1f' }) +
+        text(132, 288 + i * 66, t, { size: 36, fill: '#fff', anchor: 'start' })).join('') +
+      rect(660, 64, 476, 502, '#fff', 28) +
+      grandStaff(692, 1104, 246, 34) +
+      line(914, staff(246, 34).y(28), 974, staff(246, 34).y(28), INK, 3) +
+      staff(246, 34).note(944, 28, ACCENT) +
+      text(1040, staff(246, 34).y(28) + 10, 'C', { size: 34, fill: '#8a4b1f' }) +
+      text(898, 524, 'Middle C joins the hands', { size: 30, fill: MUTED })
+  }],
+
+  'read-middle-c': [1200, 600, () => {
+    const at = { x: 45, w: 74, y: 190, h: 300 }
+    const cx = (i) => at.x + (i + 0.5) * at.w
+    return rect(0, 0, 1200, 600, PAGE) +
+      text(cx(7), 74, 'Middle C', { size: 50, fill: '#8a4b1f' }) + arrow(cx(7), 96, cx(7), 176, ACCENT) +
+      keyboard({ ...at, count: 15,
+        colour: (i) => (i === 7 ? ACCENT : i % 7 === 0 ? PANEL : null),
+        black: (i) => ([0, 1].includes(i % 7) ? PRIMARY : null),
+        label: (i, x) => (i % 7 === 0 ? text(x, 464, 'C', { size: 46, fill: i === 7 ? '#fff' : '#8a4b1f' }) : '') }) +
+      text(600, 560, 'C is just left of every group of two black keys', { size: 42, fill: PRIMARY })
+  }],
+
+  'read-grand-staff': [1200, 650, () => {
+    const s = staff(290, 48), right = 760
+    const tag = (p, x, label, c) => s.note(x, p, c) + text(800, s.y(p) + 15, label, { size: 42, fill: c, anchor: 'start' }) +
+      line(x + 42, s.y(p), 784, s.y(p), c, 3, 'stroke-dasharray="3 9"')
+    return rect(0, 0, 1200, 650, PAGE) + rect(30, 30, 1140, 590, '#fff', 24) + grandStaff(70, right, 290, 48) +
+      text(800, s.y(37) + 4, 'Right hand', { size: 46, fill: INK, anchor: 'start', cls: 'title' }) +
+      text(800, s.y(19) + 14, 'Left hand', { size: 46, fill: INK, anchor: 'start', cls: 'title' }) +
+      tag(32, 420, 'G (Sol)', RIGHT) +
+      line(478, s.y(28), 562, s.y(28), INK, 3) + tag(28, 520, 'Middle C (Do)', '#a8572a') +
+      tag(24, 620, 'F (Fa)', LEFT)
+  }],
+
+  'read-steps-skips': [1200, 600, () => {
+    const s = staff(330, 56)
+    const panel = (x, a, b, c, name, what) => s.lines(x, x + 510, 30) +
+      s.note(x + 160, a, INK) + s.note(x + 350, b, c) +
+      text(x + 255, 456, name, { size: 54, fill: c, cls: 'title' }) + text(x + 255, 520, what, { size: 40, fill: MUTED })
+    return rect(0, 0, 1200, 600, PAGE) + rect(30, 30, 1140, 540, '#fff', 24) +
+      panel(65, 32, 33, RIGHT, 'Step', 'line to space: next key') +
+      panel(625, 32, 34, '#a8572a', 'Skip', 'line to line: jump one key')
+  }],
+
+  'read-fingers': [1200, 600, () => {
+    const w = 140, x = 110
+    return rect(0, 0, 1200, 600, PAGE) +
+      text(600, 76, 'Right hand, thumb on middle C', { size: 48, fill: RIGHT, cls: 'title' }) +
+      keyboard({ x, y: 120, w, h: 380, count: 7,
+        colour: (i) => (i < 5 ? '#e3ecf7' : null),
+        label: (i, cx) => (i < 5 ? `<circle cx="${cx}" cy="392" r="42" fill="${RIGHT}"/>` + text(cx, 410, i + 1, { size: 50, fill: '#fff' }) +
+          text(cx, 480, LETTERS[i], { size: 42, fill: INK }) : '') }) +
+      text(600, 562, '1 is the thumb, 5 is the little finger', { size: 42, fill: MUTED })
+  }],
+
+  'names-cover': [1200, 630, () => rect(0, 0, 1200, 630, PRIMARY) +
+    text(600, 116, 'Do Re Mi or C D E?', { size: 80, fill: '#fff', cls: 'title' }) +
+    text(600, 180, 'Two names for the same notes', { size: 40, fill: TINT }) +
+    keyboard({ x: 75, y: 230, w: 150, h: 420, count: 7,
+      label: (i, x) => text(x, 538, SOLFEGE[i], { size: 50, fill: '#8a4b1f' }) + text(x, 596, LETTERS[i], { size: 46, fill: RIGHT }) })],
+
+  'names-keyboard': [1200, 600, () => rect(0, 0, 1200, 600, PAGE) +
+    keyboard({ x: 75, y: 50, w: 150, h: 500, count: 7,
+      label: (i, x) => text(x, 438, SOLFEGE[i], { size: 56, fill: '#8a4b1f' }) + text(x, 510, LETTERS[i], { size: 52, fill: RIGHT }) })],
+
+  'names-alphabet': [1200, 620, () => {
+    const x = 60, w = 120, cx = (n) => x + (n + 0.5) * w
+    return rect(0, 0, 1200, 620, PAGE) +
+      text(cx(0) - 40, 70, 'Letters start at A', { size: 42, fill: RIGHT, anchor: 'start' }) + arrow(cx(0), 90, cx(0), 150, RIGHT) +
+      text(cx(2) - 20, 124, 'Do starts at C', { size: 42, fill: '#8a4b1f', anchor: 'start' }) + arrow(cx(2) - 40, 100, cx(2) - 40, 150, ACCENT) +
+      keyboard({ x, y: 164, w, h: 410, first: 5, count: 9,
+        colour: (i) => (i === 5 ? '#e3ecf7' : i === 7 ? PANEL : null),
+        label: (i, c) => text(c, 484, SOLFEGE[i % 7], { size: 48, fill: '#8a4b1f' }) + text(c, 546, LETTERS[i % 7], { size: 48, fill: RIGHT }) })
+  }],
+}
+
+const id = new URLSearchParams(location.search).get('id')
+for (const [name, [w, h, draw]] of Object.entries(figures))
+  if (!id || id === name) document.body.insertAdjacentHTML('beforeend', `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${draw()}</svg>`)
+if (!id) document.documentElement.style.overflow = document.body.style.overflow = 'auto'
+</script>
+</body>
+</html>

@@ -4,6 +4,8 @@ title: Do Re Mi or C D E? Two names for the same notes
 date: 2026-12-13
 author: Menelaos Vergis
 tags: [note names, reading music]
+image: /images/blog/do-re-mi-or-c-d-e/cover.jpg
+coverAlt: Seven white piano keys, each with both of its names, from Do and C to Si and B
 excerpt: Half the world calls the white keys Do, Re, Mi; the other half calls them C, D, E. Here’s how the two systems line up, and why it doesn’t matter which one you learn.
 ---
 
@@ -15,7 +17,11 @@ If you grew up in Greece, Italy, France or Spain, you probably learned the notes
 |---|---|---|---|---|---|---|---|
 | Letters | C | D | E | F | G | A | B |
 
+<img src="/images/blog/do-re-mi-or-c-d-e/note-names.webp" alt="One octave of piano keys with both names on each white key: Do C, Re D, Mi E, Fa F, Sol G, La A, Si B" width="1200" height="600" loading="lazy">
+
 Do is C, and the two systems go up the white keys together. The one surprise: the letters start at **A**, which is La, not Do. That's why the letter scale "starts" in the middle of the alphabet: C D E F G A B.
+
+<img src="/images/blog/do-re-mi-or-c-d-e/letters-start-at-a.webp" alt="Piano keys from A up to B: the letter names start at A, which is La, while Do starts two white keys higher, at C" width="1200" height="620" loading="lazy">
 
 (In German-speaking countries, B is called **H**, and **B** means the black key just below it. If you ever read German music, that's why.)
 

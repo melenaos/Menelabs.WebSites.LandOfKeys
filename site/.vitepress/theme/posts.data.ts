@@ -7,6 +7,7 @@ export interface Post {
   date: string
   author: string
   tags: string[]
+  image?: string
 }
 
 declare const data: Post[]
@@ -23,6 +24,7 @@ export default createContentLoader('blog/*.md', {
         date: new Date(p.frontmatter.date).toISOString(),
         author: p.frontmatter.author ?? 'Menelaos Vergis',
         tags: p.frontmatter.tags ?? [],
+        image: p.frontmatter.image,
       }))
       .sort((a, b) => +new Date(b.date) - +new Date(a.date))
   },
