@@ -106,4 +106,4 @@ Not automatically, because MIDI carries notes and not sound. You keep hearing th
 
 ### Does it work on Windows 10?
 
-By USB, yes. Land of Keys runs on Windows 10 (version 2004 or later) and Windows 11.
+By USB, yes. Land of Keys runs on Windows 10 (version 1809 or later) and Windows 11.
