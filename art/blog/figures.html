@@ -145,6 +145,36 @@ const figures = {
         colour: (i) => (i === 5 ? '#e3ecf7' : i === 7 ? PANEL : null),
         label: (i, c) => text(c, 484, SOLFEGE[i % 7], { size: 48, fill: '#8a4b1f' }) + text(c, 546, LETTERS[i % 7], { size: 48, fill: RIGHT }) })
   }],
+
+  'connect-cover': [1200, 630, () => {
+    const row = (y, name, what) => `<circle cx="88" cy="${y}" r="16" fill="${ACCENT}"/>` +
+      text(124, y + 4, name, { size: 40, fill: '#fff', anchor: 'start' }) + text(124, y + 48, what, { size: 30, fill: TINT, anchor: 'start' })
+    return rect(0, 0, 1200, 630, PRIMARY) +
+      text(64, 132, 'Connect a digital', { size: 66, fill: '#fff', anchor: 'start', cls: 'title' }) +
+      text(64, 208, 'piano to a PC', { size: 66, fill: '#fff', anchor: 'start', cls: 'title' }) +
+      row(310, 'USB cable', 'the easy way') + row(420, 'Bluetooth MIDI', 'without a cable') +
+      text(64, 552, 'Which port, which cable, what to check', { size: 28, fill: TINT, anchor: 'start' }) +
+      rect(680, 64, 456, 502, '#fff', 28) +
+      rect(778, 104, 260, 166, INK, 14) + rect(790, 116, 236, 142, TINT, 6) +
+      [0, 1, 2, 3, 4].map((n) => line(812, 158 + n * 14, 1004, 158 + n * 14, INK, 2, 'stroke-opacity=".5"')).join('') +
+      `<ellipse cx="870" cy="193" rx="10" ry="7" fill="${ACCENT}" transform="rotate(-20 870 193)"/><ellipse cx="930" cy="179" rx="10" ry="7" fill="${ACCENT}" transform="rotate(-20 930 179)"/>` +
+      rect(744, 270, 328, 18, MUTED, 9) +
+      `<path d="M908 288 V 384" stroke="${ACCENT}" stroke-width="10" fill="none"/>` +
+      rect(720, 384, 376, 34, INK, 10) +
+      keyboard({ x: 726, y: 414, w: 26, h: 104, count: 14, colour: (i) => (i === 7 ? ACCENT : null) })
+  }],
+
+  'connect-ports': [1200, 600, () => {
+    const panel = (x, name, c, port, what, note) => rect(x, 30, 555, 540, '#fff', 24) +
+      text(x + 277, 104, name, { size: 44, fill: c }) + port(x + 277) +
+      text(x + 277, 456, what, { size: 42, fill: INK, cls: 'title' }) + text(x + 277, 516, note, { size: 34, fill: MUTED })
+    const square = (cx) => `<path d="M${cx - 62} 206 L${cx - 36} 176 H${cx + 36} L${cx + 62} 206 V326 H${cx - 62} Z" fill="${TINT}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>` +
+      rect(cx - 28, 232, 56, 58, INK, 6)
+    const flat = (cx) => rect(cx - 100, 218, 200, 76, TINT, 6, `stroke="${INK}" stroke-width="6"`) + rect(cx - 82, 256, 164, 24, INK, 3)
+    return rect(0, 0, 1200, 600, PAGE) +
+      panel(30, 'USB TO HOST', PRIMARY, square, 'To the computer', 'the square one, Type-B') +
+      panel(615, 'USB TO DEVICE', '#a8572a', flat, 'For memory sticks', 'the flat one, Type-A')
+  }],
 }
 
 const id = new URLSearchParams(location.search).get('id')

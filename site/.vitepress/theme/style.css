@@ -63,5 +63,5 @@
 
 /* Wide tables scroll inside the article instead of widening the page on phones */
 @layer components {
-  .prose-lok :where(table) { @apply block overflow-x-auto whitespace-nowrap; }
+  .prose-lok :where(table) { @apply block overflow-x-auto; }
 }

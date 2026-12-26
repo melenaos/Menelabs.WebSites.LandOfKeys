@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "site" / "public" / "images" / "blog"
 CHROME = os.environ.get("CHROME", r"C:\Program Files\Google\Chrome\Application\chrome.exe")
 
-READ, NAMES = "read-piano-music-as-an-adult", "do-re-mi-or-c-d-e"
+READ, NAMES, CONNECT = "read-piano-music-as-an-adult", "do-re-mi-or-c-d-e", "connect-digital-piano-to-pc"
 FIGURES = {
     "read-cover": (READ, "cover.jpg", 630),
     "read-middle-c": (READ, "middle-c.webp", 600),
@@ -30,6 +30,8 @@ FIGURES = {
     "names-cover": (NAMES, "cover.jpg", 630),
     "names-keyboard": (NAMES, "note-names.webp", 600),
     "names-alphabet": (NAMES, "letters-start-at-a.webp", 620),
+    "connect-cover": (CONNECT, "cover.jpg", 630),
+    "connect-ports": (CONNECT, "usb-ports.webp", 600),
 }
 
 

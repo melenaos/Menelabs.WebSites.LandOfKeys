@@ -15,7 +15,9 @@ Get Land of Keys from the **Microsoft Store**: [Land of Keys: Learn Piano](https
 - **A Windows PC** with Windows 10 (version 1809 or later) or Windows 11.
 - **A digital piano or keyboard with MIDI**, connected by:
   - a **USB cable**: Land of Keys finds it on its own; or
-  - **Bluetooth MIDI**: pair it in Windows (Windows 11 version 25H2 or later), or connect it from inside the app.
+  - **Bluetooth MIDI**: connect it from the piano page inside the app.
+
+Not sure which cable or port? See [how to connect a digital piano to a PC](/blog/connect-digital-piano-to-pc).
 
 No speakers on your keyboard? Choose **This computer** on the piano page, and a recorded upright piano plays through your computer as you press the keys.
 
