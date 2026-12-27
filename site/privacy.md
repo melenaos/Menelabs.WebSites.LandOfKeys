@@ -51,6 +51,14 @@ We use this only to keep your progress the same on all your devices. No ads, no 
 
 **Why we may:** to provide the account you asked for (GDPR Article 6(1)(b)).
 
+## Age
+
+Accounts are for people aged **16 and over**. Before we make a new account, the app asks whether you are 16 or older. We don't store your age. If you say you're under 16, we make no account and delete the email address you typed.
+
+Younger people can use Land of Keys without an account, and then nothing about them is sent to us.
+
+If you think a child under 16 has made an account, write to [hello@landofkeys.com](mailto:hello@landofkeys.com) and we'll delete it.
+
 ## If you buy the full course
 
 Buying needs an account: the purchase belongs to it. **We never see your card or bank details**, wherever you buy.
