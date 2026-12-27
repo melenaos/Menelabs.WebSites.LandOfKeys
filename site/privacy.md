@@ -3,10 +3,10 @@ layout: page
 title: Privacy policy
 eyebrow: Land of Keys
 description: What Land of Keys keeps about you, why, who helps us run it, and how to delete it. Short and plain.
-lead: Land of Keys works without an account, and then nothing about you leaves your computer. This page explains what changes if you sign in, and what the website itself sees.
+lead: Land of Keys works without an account, and then nothing about you leaves your device. This page explains what changes if you sign in, and what the website itself sees.
 ---
 
-*Last updated: 20 December 2026*
+*Last updated: 27 December 2026*
 
 ## Who we are
 
@@ -16,13 +16,13 @@ Questions about your data: **[hello@landofkeys.com](mailto:hello@landofkeys.com)
 
 ## Using the app without an account
 
-You can use Land of Keys as a guest: the free part needs no account. Your progress, your settings and the names of the learners on your computer stay on that computer. Nothing is sent to us.
+You can use Land of Keys as a guest: the free part needs no account. Your progress, your settings and the names of the learners on your computer, phone or tablet stay on that device. Nothing is sent to us.
 
-Learner names never leave your computer, even when you sign in.
+Learner names never leave your device, even when you sign in.
 
 ## If you create an account
 
-An account is optional. It keeps your progress the same on every computer you use.
+An account is optional. It keeps your progress the same on every device you use.
 
 ### How you sign in
 
@@ -43,22 +43,33 @@ Sign-in codes are kept only in a scrambled one-way form (a hash). A code works o
 
 When you're signed in, the app sends us:
 
-- each practice run you finish: which piece or exercise, the day, your accuracy, the minutes, and a random id for the computer you played it on;
+- each practice run you finish: which piece or exercise, the day, your accuracy, the minutes, and a random id for the device you played it on;
 - which reading pages and drills you've marked as done;
 - three settings: your chosen course, your marker on the map, and how note names are shown (Do Re Mi or C D E).
 
-We use this only to keep your progress the same on all your computers. No ads, no selling, no profiling.
+We use this only to keep your progress the same on all your devices. No ads, no selling, no profiling.
 
 **Why we may:** to provide the account you asked for (GDPR Article 6(1)(b)).
 
 ## If you buy the full course
 
-Buying needs an account: the purchase belongs to it. Our reseller **Paddle** (Paddle.com Market Ltd, the merchant of record) takes the payment. Paddle collects your payment details, your billing country and anything else it needs for the payment and for tax, under [Paddle's privacy notice](https://www.paddle.com/legal/privacy). **We never see your card or bank details.**
+Buying needs an account: the purchase belongs to it. **We never see your card or bank details**, wherever you buy.
+
+**On a Windows computer**, our reseller **Paddle** (Paddle.com Market Ltd, the merchant of record) takes the payment. Paddle collects your payment details, your billing country and anything else it needs for the payment and for tax, under [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
 
 From Paddle we receive, and keep:
 
 - the **order id**, the **email address** used, which **product** you bought, the **amount and currency**, and **when** you paid;
 - whether it was later **refunded**.
+
+**In the Android app**, **Google Play** takes the payment, under [Google's privacy policy](https://policies.google.com/privacy). When you buy, the app gives Google Play a scrambled one-way form (a hash) of your account's id, so that we can tell whose purchase it is.
+
+From Google Play we receive, and keep:
+
+- the **order number**, which **product** you bought, and **when** you paid;
+- whether it was later **refunded**.
+
+With them we keep the **email address** of the Land of Keys account that bought it.
 
 ### Family licence
 
@@ -72,7 +83,7 @@ Our server writes one line for each request it handles: the method, the path, th
 
 The server also counts how many sign-ins and syncs succeed or fail. The counts hold no personal data.
 
-The app keeps its own log files on your computer only. They are not sent to us.
+The app keeps its own log files on your device only. They are not sent to us.
 
 **Why we may:** to keep the service running and secure (our legitimate interest, GDPR Article 6(1)(f)).
 
@@ -90,7 +101,8 @@ The app keeps its own log files on your computer only. They are not sent to us.
 - **Twilio SendGrid**: sends the sign-in code emails, so it gets your email address and the code. See [Twilio's privacy notice](https://www.twilio.com/en-us/legal/privacy).
 - **Google** and **Microsoft**: only when you choose to sign in with them, under their own privacy policies.
 - **Cloudflare**: sits in front of our server (its address and secure connection), so your connection to our server passes through it. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
-- **Paddle** (United Kingdom): sells the full course as our merchant of record: it takes the payment, handles tax and sends receipts. See [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
+- **Paddle** (United Kingdom): sells the full course on Windows as our merchant of record: it takes the payment, handles tax and sends receipts. See [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
+- **Google Play**: sells the full course in the Android app: it takes the payment, handles tax and sends receipts. See [Google's privacy policy](https://policies.google.com/privacy).
 
 Some of these companies are in the United States. Where your data leaves the EU, it is protected by the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.
 
@@ -102,11 +114,11 @@ Purchase records are different: we keep them after an account is deleted, so tha
 
 ## Deleting your account
 
-Signed in, open the **Account** page in the app and delete your account. If you last signed in more than 10 minutes ago, the app first asks for a fresh code.
+Signed in, press the round button at the top of the Land of Keys app, choose **You and your account**, and delete your account. If you last signed in more than 10 minutes ago, the app first asks for a fresh code.
 
-Deleting removes, at once, your account, every way you sign in, your sessions and all the progress we keep. The progress on your computer stays there. Your purchase records are kept, no longer linked to any account (see above).
+Deleting removes, at once, your account, every way you sign in, your sessions and all the progress we keep. The progress on your device stays there. Your purchase records are kept, no longer linked to any account (see above).
 
-Signing out is different: it keeps your account, and that computer just stops syncing.
+Signing out is different: it keeps your account, and that device just stops syncing.
 
 You can also write to [hello@landofkeys.com](mailto:hello@landofkeys.com) and we will delete it for you.
 
