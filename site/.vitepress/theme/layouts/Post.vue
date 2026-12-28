@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 import DownloadButton from '../components/DownloadButton.vue'
+import GooglePlayBadge from '../components/GooglePlayBadge.vue'
 import { founder } from '../../site'
 
 const { frontmatter } = useData()
@@ -27,7 +28,10 @@ const date = computed(() =>
     <aside class="mt-16 rounded-2xl bg-primary-tint p-8">
       <h2 class="font-display text-2xl font-semibold">Practise on your own piano</h2>
       <p class="mt-2 text-muted">Land of Keys teaches you to read music, one note at a time, on your own digital piano.</p>
-      <DownloadButton class="mt-5" />
+      <div class="mt-5 flex flex-wrap items-center gap-3">
+        <DownloadButton />
+        <GooglePlayBadge />
+      </div>
     </aside>
   </article>
 </template>

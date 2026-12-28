@@ -15,7 +15,7 @@ So Land of Keys does a few things deliberately:
 - **It reads your piano, not your microphone.** Your digital piano connects by USB or Bluetooth MIDI, so the app knows exactly which key you pressed.
 - **It waits for you.** No timer pushes you on while you're still reading the note.
 - **It teaches reading, not just playing.** Hand and finger on every note, short reading pages, quick drills, and songs that each add one new thing.
-- **It works without an account.** Everything stays on your computer unless you choose to sign in. See our [privacy policy](/privacy).
+- **It works without an account.** Everything stays on your device unless you choose to sign in. See our [privacy policy](/privacy).
 
 ## Who makes it
 

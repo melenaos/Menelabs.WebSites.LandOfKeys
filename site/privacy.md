@@ -100,7 +100,7 @@ The app keeps its own log files on your device only. They are not sent to us.
 - Its fonts are served from this site, so no font service sees you.
 - It sets no cookies.
 - It is hosted on **GitHub Pages**, whose servers see your IP address when they send you a page. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-- The Download buttons take you to the app's page in the **Microsoft Store**, which Microsoft runs under its own [privacy statement](https://privacy.microsoft.com/privacystatement). The Google Play links take you to its page on **Google Play**, which Google runs under its own [privacy policy](https://policies.google.com/privacy).
+- The Download buttons take you to the app's page in the **Microsoft Store**, which Microsoft runs under its own [privacy statement](https://privacy.microsoft.com/privacystatement). The Google Play badges and links take you to its page on **Google Play**, which Google runs under its own [privacy policy](https://policies.google.com/privacy).
 - We count visits with **Umami**, which we run ourselves at pulse.menelabs.com. It uses no cookies and does not store your IP address.
 
 ## Who helps us run it

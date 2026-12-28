@@ -1,6 +1,6 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
 import tailwindcss from '@tailwindcss/vite'
-import { siteUrl, downloadUrl, umamiWebsiteId, company, founder } from './site'
+import { siteUrl, downloadUrl, googlePlayUrl, umamiWebsiteId, company, founder } from './site'
 
 const pageUrl = (page: string) => `${siteUrl}/${page.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')}`
 
@@ -20,18 +20,18 @@ const softwareApplication = {
   '@type': 'SoftwareApplication',
   '@id': `${siteUrl}/#app`,
   name: 'Land of Keys',
-  description: 'A Windows app that teaches adult beginners to read music and play piano on their own digital piano.',
+  description: 'An app for Windows and Android that teaches adult beginners to read music and play piano on their own digital piano.',
   url: `${siteUrl}/`,
   applicationCategory: 'EducationalApplication',
-  operatingSystem: 'Windows 10, Windows 11',
-  ...(downloadUrl ? { downloadUrl } : {}),
+  operatingSystem: 'Windows 10, Windows 11, Android 8.0 or later',
+  downloadUrl: [downloadUrl, googlePlayUrl].filter(Boolean),
   publisher: { '@id': organizationId },
 }
 
 export default defineConfig({
   lang: 'en-US',
   title: 'Land of Keys',
-  description: 'Learn to read music and play piano on your own digital piano. A calm, step-by-step piano course for adults, for Windows.',
+  description: 'Learn to read music and play piano on your own digital piano. A calm, step-by-step piano course for adults, for Windows and Android.',
   cleanUrls: true,
   lastUpdated: true,
 

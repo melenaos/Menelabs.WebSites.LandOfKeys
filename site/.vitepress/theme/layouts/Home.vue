@@ -2,12 +2,12 @@
 import { data as posts } from '../posts.data'
 import HeroArt from '../components/HeroArt.vue'
 import DownloadButton from '../components/DownloadButton.vue'
-import { googlePlayUrl } from '../../site'
+import GooglePlayBadge from '../components/GooglePlayBadge.vue'
 
 const latest = posts.slice(0, 3)
 
 const steps = [
-  { n: '1', title: 'Connect your piano', text: 'Plug your digital piano into the computer with a USB cable, or pair it over Bluetooth MIDI. Land of Keys finds it on its own.' },
+  { n: '1', title: 'Connect your piano', text: 'Plug your digital piano into your computer with a USB cable, or connect it to your computer or Android phone over Bluetooth MIDI.' },
   { n: '2', title: 'Read the next note', text: 'Real sheet music on a grand staff. Each note shows which hand and finger to use, and the key lights up on the screen.' },
   { n: '3', title: 'Play it on your piano', text: 'The lesson waits until you press the right key. No timer chasing you. Take the time you need to read.' },
 ]
@@ -27,20 +27,18 @@ const features = [
   <section class="overflow-hidden">
     <div class="container-x grid items-center gap-12 py-16 md:py-24 lg:grid-cols-2">
       <div>
-        <p class="eyebrow">Piano lessons for adults · Windows</p>
+        <p class="eyebrow">Piano lessons for adults · Windows and Android</p>
         <h1 class="mt-4 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">Learn to read music on your own piano</h1>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
           Land of Keys connects to your digital piano and teaches you, one calm step at a time, to read real sheet music
           and play it with both hands.
         </p>
-        <div class="mt-8 flex flex-wrap gap-3">
+        <div class="mt-8 flex flex-wrap items-center gap-3">
           <DownloadButton />
+          <GooglePlayBadge />
           <a href="#how-it-works" class="btn-ghost">How it works</a>
         </div>
-        <p class="mt-4 text-sm text-muted">For Windows 10 and 11, with a digital piano that connects by USB or Bluetooth MIDI.</p>
-        <p class="mt-2 text-sm text-muted">
-          On Android? <a :href="googlePlayUrl" class="font-semibold text-primary underline underline-offset-2" data-umami-event="download-google-play">Get it on Google Play</a>
-        </p>
+        <p class="mt-4 text-sm text-muted">For Windows 10 and 11, and Android 8.0 or later, with a digital piano that has MIDI.</p>
       </div>
       <div class="rounded-[2rem] bg-primary-tint p-4 shadow-sm sm:p-8">
         <HeroArt />
@@ -99,14 +97,14 @@ const features = [
   <section class="py-16 md:py-24">
     <div class="container-x grid gap-6 md:grid-cols-2">
       <div class="rounded-2xl bg-surface p-8 shadow-sm ring-1 ring-ink/5">
-        <h2 class="text-2xl font-semibold">One computer, the whole household</h2>
+        <h2 class="text-2xl font-semibold">One device, the whole household</h2>
         <p class="mt-3 leading-relaxed text-muted">“Who’s practising?” Each learner picks their name and gets their own progress and settings.</p>
       </div>
       <div class="rounded-2xl bg-surface p-8 shadow-sm ring-1 ring-ink/5">
         <h2 class="text-2xl font-semibold">No account needed</h2>
         <p class="mt-3 leading-relaxed text-muted">
-          Use everything as a guest, and your progress stays on your computer. Sign in only if you want your progress on
-          more than one computer. <a href="/privacy" class="font-semibold text-primary underline underline-offset-2">Our privacy policy</a>
+          Use everything as a guest, and your progress stays on your device. Sign in only if you want your progress on
+          more than one device. <a href="/privacy" class="font-semibold text-primary underline underline-offset-2">Our privacy policy</a>
         </p>
       </div>
     </div>
@@ -134,8 +132,9 @@ const features = [
       <div class="rounded-[2rem] bg-primary px-6 py-14 text-center text-white sm:px-12">
         <h2 class="text-3xl font-semibold !text-white sm:text-4xl">Your piano is waiting</h2>
         <p class="mx-auto mt-4 max-w-xl text-lg text-white/80">Twenty minutes a day, at your own pace.</p>
-        <div class="mt-8 flex justify-center">
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
           <DownloadButton class="!bg-white !text-primary hover:!bg-primary-tint" />
+          <GooglePlayBadge />
         </div>
       </div>
     </div>

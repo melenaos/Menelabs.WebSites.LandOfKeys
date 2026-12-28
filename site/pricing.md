@@ -23,7 +23,7 @@ The rest of the course stays visible on the map, marked "part of the full course
 - Every world of the path, from your first note to The Grand Stage: all 27 worlds in three levels.
 - Every song: the step-by-step ladder, the children's, folk, classical, Christmas and fun collections.
 - Everything we add to the full course later, at no extra cost.
-- For one person: it belongs to your account and unlocks on every computer where you sign in.
+- For one person: it belongs to your account and unlocks on every device where you sign in.
 
 ## Family licence
 
@@ -36,10 +36,12 @@ The rest of the course stays visible on the map, marked "part of the full course
 ## How buying works
 
 1. In the app, open **Unlock the full course** and sign in (with an emailed code, Google or Microsoft). The course belongs to that account.
-2. Pay in your browser. Our reseller **Paddle** handles the payment, sends the receipt and adds any VAT or sales tax for your country. You see the final price before you pay.
-3. Go back to Land of Keys. The full course unlocks there within a minute, and stays unlocked offline.
+2. Pay. You see the final price first.
+   - **On Windows**, you pay in your browser. Our reseller **Paddle** handles the payment, sends the receipt and adds any VAT or sales tax for your country.
+   - **On Android**, you pay through **Google Play**, inside the app.
+3. The full course unlocks in Land of Keys, and stays unlocked offline.
 
-Prices are in US dollars. Paddle can show them in your own currency.
+The prices above are in US dollars. Paddle can show them in your own currency. In the Android app, Google Play shows its price in your currency, and it can differ a little.
 
 ## Changed your mind?
 
