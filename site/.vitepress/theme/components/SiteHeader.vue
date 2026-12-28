@@ -2,7 +2,6 @@
 import { ref } from 'vue'
 import { useRoute } from 'vitepress'
 import Logo from './Logo.vue'
-import DownloadButton from './DownloadButton.vue'
 
 const links = [
   { text: 'How it works', href: '/#how-it-works' },
@@ -30,7 +29,11 @@ const isActive = (href: string) => href !== '/#how-it-works' && route.path.start
           class="text-sm font-semibold transition-colors hover:text-primary"
           :class="isActive(link.href) ? 'text-primary' : 'text-muted'"
         >{{ link.text }}</a>
-        <DownloadButton label="Download" class="!px-5 !py-2 !text-sm" />
+        <!-- To the page with both stores, so no "download" event here: that one counts clicks to the Microsoft Store -->
+        <a href="/download" class="btn-primary !px-5 !py-2 !text-sm">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14" /></svg>
+          Download
+        </a>
       </nav>
       <button
         class="rounded-lg p-2 text-ink md:hidden"
@@ -47,7 +50,10 @@ const isActive = (href: string) => href !== '/#how-it-works' && route.path.start
     </div>
     <nav v-if="open" id="mobile-nav" class="container-x flex flex-col gap-1 pb-4 md:hidden" aria-label="Main">
       <a v-for="link in links" :key="link.href" :href="link.href" class="rounded-lg px-2 py-2 font-semibold text-ink hover:bg-primary-tint" @click="open = false">{{ link.text }}</a>
-      <DownloadButton class="mt-2" />
+      <a href="/download" class="btn-primary mt-2" @click="open = false">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14" /></svg>
+        Download
+      </a>
     </nav>
   </header>
 </template>

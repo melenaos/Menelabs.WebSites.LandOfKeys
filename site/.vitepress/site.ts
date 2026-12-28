@@ -2,11 +2,11 @@
 
 export const siteUrl = 'https://landofkeys.com'
 
-// The app's Microsoft Store page: every Download button goes there. Its host is named in privacy.md ("This website"),
+// The app's Microsoft Store page: every Download button goes there (GooglePlayBadge.vue goes to Google Play). Its host is named in privacy.md ("This website"),
 // because it sees every downloader's IP. Empty sends the buttons to /download instead.
 export const downloadUrl = 'https://apps.microsoft.com/detail/9MWQD2KXF518'
 
-// The Android app's Google Play page.
+// The Android app's Google Play page, behind every Google Play badge. Named in privacy.md too.
 export const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.menelabs.landofkeys'
 
 // Umami website id for landofkeys.com on pulse.menelabs.com (website "Land of Keys").

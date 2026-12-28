@@ -13,7 +13,7 @@ noindex: true
 
 1. **Go back to Land of Keys.** The full course unlocks there within a minute, by itself. You don't need to restart the app.
 2. **Check your email.** Paddle, our reseller, sends your receipt. Keep it: its link is also how to ask for a refund.
-3. **On another computer**, sign in with the same account and the full course is there too.
+3. **On another device**, sign in with the same account and the full course is there too.
 
 Bought the family licence? In the app, open **You** and give your two places by email address.
 
