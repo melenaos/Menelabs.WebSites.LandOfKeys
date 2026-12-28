@@ -6,6 +6,9 @@ export const siteUrl = 'https://landofkeys.com'
 // because it sees every downloader's IP. Empty sends the buttons to /download instead.
 export const downloadUrl = 'https://apps.microsoft.com/detail/9MWQD2KXF518'
 
+// The Android app's Google Play page.
+export const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.menelabs.landofkeys'
+
 // Umami website id for landofkeys.com on pulse.menelabs.com (website "Land of Keys").
 export const umamiWebsiteId = 'ac9f3f74-5317-4bc3-80fa-5b5be4b1804e'
 
