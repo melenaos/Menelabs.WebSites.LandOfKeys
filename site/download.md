@@ -3,10 +3,12 @@ layout: page
 title: Download Land of Keys
 eyebrow: Download
 description: "Land of Keys for Windows 10 and 11. What you need: a Windows PC and a digital piano that connects by USB or Bluetooth MIDI."
-lead: Land of Keys runs on Windows and connects to your digital piano.
+lead: Land of Keys runs on Windows and Android, and connects to your digital piano.
 ---
 
 Get Land of Keys from the **Microsoft Store**: [Land of Keys: Learn Piano](https://apps.microsoft.com/detail/9MWQD2KXF518){data-umami-event="download"}. The Store installs it and keeps it up to date.
+
+On Android 8.0 or later, get it from **Google Play**: [Land of Keys](https://play.google.com/store/apps/details?id=com.menelabs.landofkeys){data-umami-event="download-google-play"}.
 
 **Free to start**: the first five worlds need no account and no payment. The full course is one purchase: **$19**, or **$25** for a family of three, with no subscription. See [pricing](/pricing).
 

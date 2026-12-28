@@ -2,6 +2,7 @@
 import { data as posts } from '../posts.data'
 import HeroArt from '../components/HeroArt.vue'
 import DownloadButton from '../components/DownloadButton.vue'
+import { googlePlayUrl } from '../../site'
 
 const latest = posts.slice(0, 3)
 
@@ -37,6 +38,9 @@ const features = [
           <a href="#how-it-works" class="btn-ghost">How it works</a>
         </div>
         <p class="mt-4 text-sm text-muted">For Windows 10 and 11, with a digital piano that connects by USB or Bluetooth MIDI.</p>
+        <p class="mt-2 text-sm text-muted">
+          On Android? <a :href="googlePlayUrl" class="font-semibold text-primary underline underline-offset-2" data-umami-event="download-google-play">Get it on Google Play</a>
+        </p>
       </div>
       <div class="rounded-[2rem] bg-primary-tint p-4 shadow-sm sm:p-8">
         <HeroArt />
