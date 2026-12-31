@@ -2,7 +2,7 @@
 layout: page
 title: Thank you
 eyebrow: Land of Keys
-description: Your Land of Keys purchase is complete. Go back to the app; the full course unlocks there.
+description: Your Land of Keys purchase is complete. Open the app; the full course unlocks there.
 lead: Your payment went through. Welcome to the full course.
 noindex: true
 ---
@@ -11,7 +11,8 @@ noindex: true
 
 ## What happens now
 
-1. **Go back to Land of Keys.** The full course unlocks there within a minute, by itself. You don't need to restart the app.
+1. **Open Land of Keys.** If you bought from the app, the full course unlocks there within a minute, by itself. If you bought on this website, sign in with **the email you paid with** (choose the emailed code if you're not sure). Already signed in with it? Close the app and open it again.
+   Don't have the app yet? [Download it](/download).
 2. **Check your email.** Paddle, our reseller, sends your receipt. Keep it: its link is also how to ask for a refund.
 3. **On another device**, sign in with the same account and the full course is there too.
 

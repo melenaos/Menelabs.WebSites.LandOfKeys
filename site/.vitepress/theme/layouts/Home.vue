@@ -3,6 +3,8 @@ import { data as posts } from '../posts.data'
 import HeroArt from '../components/HeroArt.vue'
 import DownloadButton from '../components/DownloadButton.vue'
 import GooglePlayBadge from '../components/GooglePlayBadge.vue'
+import BuyButton from '../components/BuyButton.vue'
+import { products, type ProductKey } from '../../site'
 
 const latest = posts.slice(0, 3)
 
@@ -20,6 +22,11 @@ const features = [
   { title: 'Practise your way', text: 'One hand at a time, a few bars on a loop, or play along at 50, 75 or 100 % speed. A clean run with both hands earns up to three stars.' },
   { title: 'Listen first', text: 'Hear a piece before you play it, on your piano’s own sound, with the highlight following along.' },
 ]
+
+const offers: { key: ProductKey; title: string; text: string }[] = [
+  { key: 'full-course', title: 'Full course', text: 'All 27 worlds and every song, for one person, on Windows and Android.' },
+  { key: 'full-course-family', title: 'Family licence', text: 'The same full course for three people, each with their own account.' },
+]
 </script>
 
 <template>
@@ -36,7 +43,7 @@ const features = [
         <div class="mt-8 flex flex-wrap items-center gap-3">
           <DownloadButton />
           <GooglePlayBadge />
-          <a href="#how-it-works" class="btn-ghost">How it works</a>
+          <a href="#buy" class="btn-ghost">Buy the full course, {{ products['full-course'].price }}</a>
         </div>
         <p class="mt-4 text-sm text-muted">For Windows 10 and 11, and Android 8.0 or later, with a digital piano that has MIDI.</p>
       </div>
@@ -75,6 +82,27 @@ const features = [
     </div>
   </section>
 
+  <!-- Buy -->
+  <section id="buy" class="scroll-mt-20 bg-surface py-16 md:py-24">
+    <div class="container-x">
+      <p class="eyebrow">Buy once</p>
+      <h2 class="mt-3 max-w-2xl text-3xl font-semibold sm:text-4xl">One payment, no subscription</h2>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+        The first five worlds are free, so try them with your piano first. The full course then unlocks on Windows and
+        Android with the same account, and you can have your money back within 14 days.
+      </p>
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        <div v-for="offer in offers" :key="offer.key" class="rounded-2xl border border-ink/10 bg-page p-6 sm:p-8">
+          <h3 class="text-xl font-semibold">{{ offer.title }}</h3>
+          <p class="mt-3 font-display text-4xl font-semibold text-ink">{{ products[offer.key].price }} <span class="font-sans text-base font-normal text-muted">once</span></p>
+          <p class="mt-3 leading-relaxed text-muted">{{ offer.text }}</p>
+          <BuyButton :product="offer.key" />
+        </div>
+      </div>
+      <a href="/pricing" class="mt-6 inline-block font-semibold text-primary underline underline-offset-2">What’s included, and how buying works</a>
+    </div>
+  </section>
+
   <!-- Do Re Mi -->
   <section class="bg-accent-panel py-16 md:py-20">
     <div class="container-x grid items-center gap-10 md:grid-cols-2">
@@ -103,8 +131,8 @@ const features = [
       <div class="rounded-2xl bg-surface p-8 shadow-sm ring-1 ring-ink/5">
         <h2 class="text-2xl font-semibold">No account needed</h2>
         <p class="mt-3 leading-relaxed text-muted">
-          Use everything as a guest, and your progress stays on your device. Sign in only if you want your progress on
-          more than one device. <a href="/privacy" class="font-semibold text-primary underline underline-offset-2">Our privacy policy</a>
+          Use the free part as a guest, and your progress stays on your device. Sign in only if you want your progress on
+          more than one device, or the full course. <a href="/privacy" class="font-semibold text-primary underline underline-offset-2">Our privacy policy</a>
         </p>
       </div>
     </div>

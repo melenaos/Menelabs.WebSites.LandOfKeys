@@ -2,7 +2,7 @@
 layout: page
 title: Checkout
 eyebrow: Land of Keys
-description: The secure checkout for the Land of Keys full course, processed by Paddle. Start it from the app.
+description: The secure checkout for the Land of Keys full course, processed by Paddle.
 lead: The secure payment page for the Land of Keys full course.
 noindex: true
 ---
@@ -12,13 +12,13 @@ import CheckoutLauncher from './.vitepress/theme/components/CheckoutLauncher.vue
 </script>
 
 <!--
-  The pay page the app's checkout sends buyers to, with ?_ptxn=<transaction>. Not in the menus or the sitemap.
+  The pay page: the app's checkout sends buyers here with ?_ptxn=<transaction>, the Buy buttons on /pricing with ?buy=<product>. Not in the menus or the sitemap.
   Production's Purchases__PayPageUrl points here. See CheckoutLauncher.vue for why it lives on this site.
 -->
 
 <CheckoutLauncher />
 
-The full course is bought from inside the app. If the payment window didn't open, or you landed here without starting a purchase, open Land of Keys, choose **Unlock the full course**, and sign in. You'll be brought back here to pay.
+You can buy the full course from the [pricing page](/pricing) or from inside the app: open Land of Keys, choose **Unlock the full course**, and sign in. Either way, you pay here.
 
 Land of Keys is a piano course for adults that connects to your own digital piano. The first five worlds are free; the full course is **$19 once**, or **$25 for a family of three**. Payments are handled by our reseller [Paddle](https://www.paddle.com), the merchant of record, who takes the payment, adds any sales tax and sends the receipt.
 

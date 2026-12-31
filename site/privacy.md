@@ -6,7 +6,7 @@ description: What Land of Keys keeps about you, why, who helps us run it, and ho
 lead: Land of Keys works without an account, and then nothing about you leaves your device. This page explains what changes if you sign in, and what the website itself sees.
 ---
 
-*Last updated: 28 December 2026*
+*Last updated: 31 December 2026*
 
 ## Who we are
 
@@ -61,9 +61,9 @@ If you think a child under 16 has made an account, write to [hello@landofkeys.co
 
 ## If you buy the full course
 
-Buying needs an account: the purchase belongs to it. **We never see your card or bank details**, wherever you buy.
+The purchase belongs to a Land of Keys account. If you buy on this website before you have one, we keep it under the email address you paid with, and it goes to the account that signs in with that address. **We never see your card or bank details**, wherever you buy.
 
-**On a Windows computer**, our reseller **Paddle** (Paddle.com Market Ltd, the merchant of record) takes the payment. Paddle collects your payment details, your billing country and anything else it needs for the payment and for tax, under [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
+**On this website and on a Windows computer**, our reseller **Paddle** (Paddle.com Market Ltd, the merchant of record) takes the payment. Paddle collects your payment details, your billing country and anything else it needs for the payment and for tax, under [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
 
 From Paddle we receive, and keep:
 
@@ -98,9 +98,10 @@ The app keeps its own log files on your device only. They are not sent to us.
 ## This website
 
 - Its fonts are served from this site, so no font service sees you.
-- It sets no cookies.
+- It sets no cookies of its own. The payment page loads **Paddle**'s payment window when you go to pay, under [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
 - It is hosted on **GitHub Pages**, whose servers see your IP address when they send you a page. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - The Download buttons take you to the app's page in the **Microsoft Store**, which Microsoft runs under its own [privacy statement](https://privacy.microsoft.com/privacystatement). The Google Play badges and links take you to its page on **Google Play**, which Google runs under its own [privacy policy](https://policies.google.com/privacy).
+- The YouTube link takes you to our channel on **YouTube**, which Google runs under the same policy.
 - We count visits with **Umami**, which we run ourselves at pulse.menelabs.com. It uses no cookies and does not store your IP address.
 
 ## Who helps us run it
@@ -109,7 +110,7 @@ The app keeps its own log files on your device only. They are not sent to us.
 - **Twilio SendGrid**: sends the sign-in code emails, so it gets your email address and the code. See [Twilio's privacy notice](https://www.twilio.com/en-us/legal/privacy).
 - **Google** and **Microsoft**: only when you choose to sign in with them, under their own privacy policies.
 - **Cloudflare**: sits in front of our server (its address and secure connection), so your connection to our server passes through it. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
-- **Paddle** (United Kingdom): sells the full course on Windows as our merchant of record: it takes the payment, handles tax and sends receipts. See [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
+- **Paddle** (United Kingdom): sells the full course on this website and on Windows as our merchant of record: it takes the payment, handles tax and sends receipts. See [Paddle's privacy notice](https://www.paddle.com/legal/privacy).
 - **Google Play**: sells the full course in the Android app: it takes the payment, handles tax and sends receipts. See [Google's privacy policy](https://policies.google.com/privacy).
 
 Some of these companies are in the United States. Where your data leaves the EU, it is protected by the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.
