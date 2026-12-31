@@ -47,7 +47,7 @@ const steps = [
           <GooglePlayBadge />
         </div>
         <p class="mt-5 max-w-xl text-sm leading-relaxed text-muted">
-          The first five worlds are free, with no account. The full course is one purchase, with no subscription:
+          The first five worlds are free, with no account. The full course is one purchase for both Windows and Android, with no subscription:
           <a href="/pricing" class="font-semibold text-primary underline underline-offset-2">see pricing</a>
         </p>
       </div>

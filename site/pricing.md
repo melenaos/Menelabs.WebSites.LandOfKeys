@@ -23,7 +23,8 @@ The rest of the course stays visible on the map, marked "part of the full course
 - Every world of the path, from your first note to The Grand Stage: all 27 worlds in three levels.
 - Every song: the step-by-step ladder, the children's, folk, classical, Christmas and fun collections.
 - Everything we add to the full course later, at no extra cost.
-- For one person: it belongs to your account and unlocks on every device where you sign in.
+- **Buy once, play on Windows and Android.** Wherever you buy it, the course belongs to your account and unlocks on every device where you sign in.
+- For one person.
 
 ## Family licence
 
