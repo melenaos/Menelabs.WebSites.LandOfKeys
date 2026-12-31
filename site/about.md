@@ -25,4 +25,4 @@ The founder, **Menelaos Vergis**, has spent over 20 years building software. Rea
 
 ## Get in touch
 
-Questions, ideas, or a piano that won't connect? Write to [hello@landofkeys.com](mailto:hello@landofkeys.com).
+Questions, ideas, or a piano that won't connect? Write to [hello@landofkeys.com](mailto:hello@landofkeys.com). We're also on [YouTube](https://www.youtube.com/@landofkeys).

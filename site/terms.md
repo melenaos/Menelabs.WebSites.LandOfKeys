@@ -2,11 +2,11 @@
 layout: page
 title: Terms of use and sale
 eyebrow: Land of Keys
-description: The terms for using Land of Keys and buying its full course. One purchase, no subscription, 14-day refunds, sold through Paddle on Windows and Google Play on Android.
+description: The terms for using Land of Keys and buying its full course. One purchase, no subscription, 14-day refunds, sold through Paddle on this website and on Windows, and Google Play on Android.
 lead: The rules for using Land of Keys and buying its full course, in plain words.
 ---
 
-*Last updated: 28 December 2026*
+*Last updated: 31 December 2026*
 
 ## Who we are
 
@@ -20,9 +20,9 @@ The free part (the first five worlds and two Christmas carols) needs no account 
 
 ## Who sells the full course
 
-**On Windows**, our order process is conducted by our online reseller **Paddle.com**. Paddle.com is the Merchant of Record for all our orders made there. Paddle provides all customer service inquiries and handles returns.
+**On this website and on Windows**, our order process is conducted by our online reseller **Paddle.com**. Paddle.com is the Merchant of Record for all our orders made there. Paddle provides all customer service inquiries and handles returns.
 
-So when you buy on Windows, Paddle takes the payment, charges any VAT or sales tax that applies where you live, and sends your receipt. [Paddle's buyer terms](https://www.paddle.com/legal/checkout-buyer-terms) apply to the payment itself.
+So when you buy there, Paddle takes the payment, charges any VAT or sales tax that applies where you live, and sends your receipt. [Paddle's buyer terms](https://www.paddle.com/legal/checkout-buyer-terms) apply to the payment itself.
 
 **In the Android app**, you buy through **Google Play**. Google Play takes the payment and sends your receipt, and [Google Play's terms](https://play.google.com/about/play-terms/) apply to the payment itself.
 
@@ -37,7 +37,7 @@ The full course unlocks every world of the path and every song in the app, and e
 
 ## Your licence
 
-A purchase gives you a personal licence to use the full course, without end and with no further payment. It belongs to the **Land of Keys account** you bought it with:
+A purchase gives you a personal licence to use the full course, without end and with no further payment. It belongs to the **Land of Keys account** you bought it with or, if you bought it on this website, the account that signs in with the email address you paid with:
 
 - It unlocks on every device where you sign in with that account, and keeps working offline.
 - Other people using the same device under their own names aren't unlocked by it. Each needs their own purchase or a place on a family licence.
@@ -55,7 +55,7 @@ A place can be taken back and given to another address **until someone signs in 
 
 You can ask for a full refund within **14 days** of buying, for any reason, wherever you bought it:
 
-- **Bought on Windows:** ask Paddle from the link in your receipt email or at [paddle.net](https://paddle.net), or write to us at [hello@landofkeys.com](mailto:hello@landofkeys.com) and we'll arrange it.
+- **Bought on this website or on Windows:** ask Paddle from the link in your receipt email or at [paddle.net](https://paddle.net), or write to us at [hello@landofkeys.com](mailto:hello@landofkeys.com) and we'll arrange it.
 - **Bought in the Android app:** write to us at [hello@landofkeys.com](mailto:hello@landofkeys.com) with the order number from your Google Play receipt, and we'll arrange it. In the first 48 hours you can also [ask Google](https://support.google.com/googleplay/answer/15574908), which decides by its own rules.
 
 A refund ends the licence: the full course locks again the next time the app is online. Your progress is never deleted. A refund of a family licence ends it for all three accounts.

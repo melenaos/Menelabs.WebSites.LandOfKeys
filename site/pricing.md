@@ -6,6 +6,10 @@ description: Land of Keys is free to start. The full piano course is one purchas
 lead: Start for free. Buy the full course once, if you want to keep going. No subscription.
 ---
 
+<script setup>
+import BuyButton from './.vitepress/theme/components/BuyButton.vue'
+</script>
+
 ## Free
 
 **$0, no account needed.**
@@ -26,6 +30,8 @@ The rest of the course stays visible on the map, marked "part of the full course
 - **Buy once, play on Windows and Android.** Wherever you buy it, the course belongs to your account and unlocks on every device where you sign in.
 - For one person.
 
+<BuyButton product="full-course" />
+
 ## Family licence
 
 **$25, once.** Launch price.
@@ -34,13 +40,21 @@ The rest of the course stays visible on the map, marked "part of the full course
 - You give the two places by email address, from the app. Whoever signs in with that address gets the full course.
 - You can change a place you've given until someone signs in with it. After that, it's theirs for good.
 
+<BuyButton product="full-course-family" />
+
 ## How buying works
 
-1. In the app, open **Unlock the full course** and sign in (with an emailed code, Google or Microsoft). The course belongs to that account.
-2. Pay. You see the final price first.
-   - **On Windows**, you pay in your browser. Our reseller **Paddle** handles the payment, sends the receipt and adds any VAT or sales tax for your country.
-   - **On Android**, you pay through **Google Play**, inside the app.
-3. The full course unlocks in Land of Keys, and stays unlocked offline.
+Try the free part first, to check that your piano connects. Then buy here or in the app:
+
+- **On this website**, choose a Buy button above and pay with the email you sign in to Land of Keys with. New to the app? Pay first, then sign in with the same email. The full course is there.
+- **In the app**, open **Unlock the full course**, sign in (with an emailed code, Google or Microsoft) and pay. The course belongs to that account.
+
+You see the final price before you pay.
+
+- **On this website and on Windows**, you pay in your browser. Our reseller **Paddle** handles the payment, sends the receipt and adds any VAT or sales tax for your country.
+- **In the Android app**, you pay through **Google Play**, inside the app.
+
+The full course unlocks in Land of Keys, and stays unlocked offline.
 
 The prices above are in US dollars. Paddle can show them in your own currency. In the Android app, Google Play shows its price in your currency, and it can differ a little.
 

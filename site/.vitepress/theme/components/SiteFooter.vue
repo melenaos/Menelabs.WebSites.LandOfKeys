@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Logo from './Logo.vue'
-import { company, contactEmail } from '../../site'
+import { company, contactEmail, youtubeUrl } from '../../site'
 
 const year = new Date().getFullYear()
 const columns = [
@@ -11,6 +11,7 @@ const columns = [
       { text: 'Pricing', href: '/pricing' },
       { text: 'Download', href: '/download' },
       { text: 'Blog', href: '/blog/' },
+      { text: 'YouTube', href: youtubeUrl, external: true },
     ],
   },
   {

@@ -1,6 +1,6 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
 import tailwindcss from '@tailwindcss/vite'
-import { siteUrl, downloadUrl, googlePlayUrl, umamiWebsiteId, company, founder } from './site'
+import { siteUrl, downloadUrl, googlePlayUrl, youtubeUrl, umamiWebsiteId, company, founder } from './site'
 
 const pageUrl = (page: string) => `${siteUrl}/${page.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')}`
 
@@ -26,6 +26,7 @@ const softwareApplication = {
   operatingSystem: 'Windows 10, Windows 11, Android 8.0 or later',
   downloadUrl: [downloadUrl, googlePlayUrl].filter(Boolean),
   publisher: { '@id': organizationId },
+  sameAs: [youtubeUrl],
 }
 
 export default defineConfig({
